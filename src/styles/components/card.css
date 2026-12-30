@@ -2,39 +2,22 @@
    COMPONENTE: TARJETA
 ============================================================ */
 .tarjeta-proyecto {
-  width: clamp(250px, 60vw, 320px);
+  width: clamp(250px, 60vw, 340px);
   flex-shrink: 0;
   background: var(--color-superficie);
   border: 1px solid var(--color-borde);
   border-radius: var(--radio-tarjeta);
   overflow: hidden;
-  transition: var(--transicion-fluida);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
   box-shadow: var(--sombra-suave);
   display: flex;
   flex-direction: column;
 }
 
 .tarjeta-proyecto:hover {
-  transform: translateY(-6px) scale(1.01);
-  box-shadow: var(--sombra-elevada);
-  border-color: var(--color-acento);
-}
-
-.tarjeta-proyecto__imagen {
-  height: clamp(140px, 25vw, 180px);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: clamp(2rem, 8vw, 3.5rem);
-  position: relative;
-  overflow: hidden;
-}
-
-.tarjeta-proyecto__imagen::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to bottom, transparent 50%, rgba(0,0,0,0.15));
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(20, 30, 40, 0.1);
+  border-color: color-mix(in srgb, var(--color-acento) 45%, var(--color-borde));
 }
 
 .tarjeta-proyecto__cuerpo {

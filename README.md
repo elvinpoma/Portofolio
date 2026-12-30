@@ -20,12 +20,26 @@ App Android nativa que consume datos de una API REST en tiempo real. Incluye alm
 
 ---
 
+### Checklist
+Aplicación móvil Android tipo lista de tareas para organizar pendientes.
+
+**Tecnologías:** Android
+
+---
+
 ### TeeLab
 Plataforma fullstack completa para gestionar catálogo de camisetas y pedidos. Incluye API REST en backend y cliente web responsivo con carrito funcional.
 
 **Tecnologías:** Node.js, Express, JavaScript, HTML5, CSS3, REST API
 
 **GitHub:** [Repositorio](https://github.com/elvinpoma/TeeLab)
+
+---
+
+### Tienda de videojuegos
+Aplicación para una tienda de videojuegos desarrollada con Java y Spring Boot.
+
+**Tecnologías:** Java, Spring Boot
 
 ---
 

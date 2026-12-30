@@ -105,7 +105,7 @@ body:hover .cursor-anillo {
   position: fixed;
   top: 0; left: 0;
   height: 2.5px;
-  background: linear-gradient(to right, var(--color-acento), #8b5cf6);
+  background: var(--color-acento);
   z-index: 1000;
   width: 0;
   transition: width 0.1s linear;
