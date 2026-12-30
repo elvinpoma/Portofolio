@@ -7,14 +7,55 @@
   border-radius: var(--radio-tarjeta);
   padding: clamp(1.2rem, 3vw, 1.75rem);
   box-shadow: var(--sombra-suave);
-  transition: var(--transicion-fluida);
+  transition: transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1),
+    border-color 0.55s ease, box-shadow 0.55s ease;
   position: relative;
 }
 
-.timeline__tarjeta:hover {
+.timeline__tarjeta:hover,
+.timeline__tarjeta:focus-visible {
   border-color: var(--color-acento);
-  transform: translateY(-4px);
-  box-shadow: var(--sombra-elevada), 0 0 0 1px var(--color-acento);
+  transform: translateY(-3px);
+  box-shadow: var(--sombra-elevada);
+  outline: none;
+}
+
+.timeline__practicas {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transform: translateY(-0.4rem);
+  transition: grid-template-rows 0.65s cubic-bezier(0.2, 0.7, 0.2, 1),
+    opacity 0.45s ease, transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1),
+    margin-top 0.55s ease;
+  margin-top: 0;
+  font-size: 0.85rem;
+  line-height: 1.65;
+  color: var(--color-texto-secundario);
+}
+
+.timeline__tarjeta:hover .timeline__practicas,
+.timeline__tarjeta:focus-visible .timeline__practicas {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  transform: translateY(0);
+  margin-top: 1rem;
+}
+
+.timeline__practicas-contenido {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.timeline__practicas p + p {
+  margin-top: 0.65rem;
+}
+
+.timeline__practicas-titulo {
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: var(--color-acento);
+  margin-bottom: 0.45rem;
 }
 
 .timeline__anio {
@@ -56,4 +97,22 @@
 
 .timeline__tarjeta:hover ~ .timeline__punto .timeline__punto-circulo {
   transform: scale(1.4);
+}
+
+@media (hover: none) {
+  .timeline__practicas {
+    grid-template-rows: 1fr;
+    opacity: 1;
+    transform: none;
+    margin-top: 1rem;
+    transition: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .timeline__tarjeta,
+  .timeline__practicas,
+  .timeline__punto-circulo {
+    transition-duration: 0.01ms;
+  }
 }
