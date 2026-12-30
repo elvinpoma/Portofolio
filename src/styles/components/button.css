@@ -11,8 +11,9 @@
   font-weight: 600;
   font-size: clamp(0.8rem, 1.5vw, 0.9rem);
   letter-spacing: 0.01em;
-  cursor: none;
-  transition: var(--transicion-fluida);
+  cursor: pointer;
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease,
+    transform 0.2s ease, box-shadow 0.2s ease;
   border: none;
   position: relative;
   overflow: hidden;
@@ -34,7 +35,7 @@
 
 .boton--primario {
   background: var(--color-acento);
-  color: #fff;
+  color: var(--color-boton-texto);
   box-shadow: 0 0 0 0 var(--color-acento-glow);
 }
 
@@ -45,14 +46,27 @@
 }
 
 .boton--contorno {
-  background: transparent;
+  background: var(--color-superficie);
   color: var(--color-texto-primario);
-  border: 1.5px solid var(--color-borde);
+  border: 1.5px solid color-mix(in srgb, var(--color-texto-primario) 30%, transparent);
 }
 
 .boton--contorno:hover {
-  border-color: var(--color-acento);
-  color: var(--color-acento);
+  background: var(--color-acento-sutil);
+  border-color: var(--color-acento-hover);
+  color: var(--color-acento-hover);
   transform: translateY(-2px);
   box-shadow: 0 8px 24px var(--color-acento-glow);
+}
+
+.boton:focus-visible {
+  outline: 3px solid var(--color-acento);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .boton,
+  .boton::before {
+    transition-duration: 0.01ms;
+  }
 }

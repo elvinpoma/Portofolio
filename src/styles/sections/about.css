@@ -93,3 +93,14 @@
   flex-direction: column;
   gap: 1rem;
 }
+
+.sobre-mi__habilidades-cabecera h3 {
+  font-size: 1rem;
+  margin-bottom: 0.35rem;
+}
+
+.sobre-mi__habilidades-cabecera p {
+  max-width: 55ch;
+  color: var(--color-texto-terciario);
+  font-size: 0.8rem;
+}

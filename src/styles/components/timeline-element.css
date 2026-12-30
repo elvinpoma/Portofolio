@@ -17,7 +17,11 @@
   border-color: var(--color-acento);
   transform: translateY(-3px);
   box-shadow: var(--sombra-elevada);
-  outline: none;
+}
+
+.timeline__tarjeta:focus-visible {
+  outline: 3px solid var(--color-acento);
+  outline-offset: 3px;
 }
 
 .timeline__practicas {

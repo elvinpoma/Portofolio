@@ -20,10 +20,10 @@ App Android nativa que consume datos de una API REST en tiempo real. Incluye alm
 
 ---
 
-### Checklist
-Aplicación móvil Android tipo lista de tareas para organizar pendientes.
+### iCheck
+Aplicación móvil Android tipo lista de tareas para organizar pendientes, conectada a una API REST.
 
-**Tecnologías:** Android
+**Tecnologías:** Kotlin, Jetpack Compose, Retrofit, Bun, Bun SQLite, MVVM, Elysia, REST API
 
 ---
 
@@ -36,10 +36,10 @@ Plataforma fullstack completa para gestionar catálogo de camisetas y pedidos. I
 
 ---
 
-### Tienda de videojuegos
-Aplicación para una tienda de videojuegos desarrollada con Java y Spring Boot.
+### Ludoteca Tan
+Tienda de videojuegos con frontend en Angular y backend Java dividido en microservicios.
 
-**Tecnologías:** Java, Spring Boot
+**Tecnologías:** Angular, TypeScript, Java, Spring Boot, Spring Cloud, H2, Microservicios, REST API
 
 ---
 

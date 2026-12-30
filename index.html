@@ -214,54 +214,58 @@
 
           <div class="sobre-mi__stats retraso-2">
             <div class="stat">
-              <span class="stat__numero">7</span>
-              <span class="stat__etiqueta">Proyectos principales</span>
+              <span class="stat__numero">9</span>
+              <span class="stat__etiqueta">Proyectos en el portafolio</span>
             </div>
             <div class="stat">
-              <span class="stat__numero">5</span>
-              <span class="stat__etiqueta">Tecnologías core</span>
+              <span class="stat__numero">4</span>
+              <span class="stat__etiqueta">Apps Android</span>
             </div>
           </div>
 
-          <div class="sobre-mi__habilidades" style="margin-top: 2.5rem;">
+          <div class="sobre-mi__habilidades">
+            <div class="sobre-mi__habilidades-cabecera">
+              <h3>Tecnologías en mis proyectos</h3>
+              <p>Repositorios públicos donde aparece cada tecnología; no es un porcentaje de dominio.</p>
+            </div>
             <div class="barra-habilidad revelar retraso-1">
               <div class="barra-habilidad__cabecera">
-                <span>Kotlin / Android</span><span>85%</span>
+                <span>Kotlin / Jetpack Compose</span><span>3 repos</span>
               </div>
-              <div class="barra-habilidad__pista">
-                <div class="barra-habilidad__relleno" data-porcentaje="85"></div>
+              <div class="barra-habilidad__pista" role="img" aria-label="Presente en 3 repositorios públicos de proyectos">
+                <div class="barra-habilidad__relleno" data-porcentaje="60"></div>
               </div>
             </div>
             <div class="barra-habilidad revelar retraso-2">
               <div class="barra-habilidad__cabecera">
-                <span>JavaScript / Node.js</span><span>80%</span>
+                <span>Java / Spring Boot</span><span>2 repos</span>
               </div>
-              <div class="barra-habilidad__pista">
+              <div class="barra-habilidad__pista" role="img" aria-label="Presente en 2 repositorios públicos de proyectos">
+                <div class="barra-habilidad__relleno" data-porcentaje="40"></div>
+              </div>
+            </div>
+            <div class="barra-habilidad revelar retraso-1">
+              <div class="barra-habilidad__cabecera">
+                <span>JavaScript / Node.js</span><span>4 repos</span>
+              </div>
+              <div class="barra-habilidad__pista" role="img" aria-label="Presente en 4 repositorios públicos de proyectos">
                 <div class="barra-habilidad__relleno" data-porcentaje="80"></div>
               </div>
             </div>
-            <div class="barra-habilidad revelar retraso-3">
+            <div class="barra-habilidad revelar retraso-2">
               <div class="barra-habilidad__cabecera">
-                <span>PostgreSQL / JDBC</span><span>60%</span>
+                <span>Angular / TypeScript</span><span>1 repo</span>
               </div>
-              <div class="barra-habilidad__pista">
-                <div class="barra-habilidad__relleno" data-porcentaje="60"></div>
+              <div class="barra-habilidad__pista" role="img" aria-label="Presente en 1 repositorio público de proyectos">
+                <div class="barra-habilidad__relleno" data-porcentaje="20"></div>
               </div>
             </div>
-            <div class="barra-habilidad revelar retraso-4">
+            <div class="barra-habilidad revelar retraso-1">
               <div class="barra-habilidad__cabecera">
-                <span>AI Agents / Skills</span><span>75%</span>
+                <span>HTML / CSS</span><span>5 repos</span>
               </div>
-              <div class="barra-habilidad__pista">
-                <div class="barra-habilidad__relleno" data-porcentaje="75"></div>
-              </div>
-            </div>
-            <div class="barra-habilidad revelar retraso-4">
-              <div class="barra-habilidad__cabecera">
-                <span>Proyectos / Robotica</span><span>30%</span>
-              </div>
-              <div class="barra-habilidad__pista">
-                <div class="barra-habilidad__relleno" data-porcentaje="30"></div>
+              <div class="barra-habilidad__pista" role="img" aria-label="Presente en 5 repositorios públicos de proyectos">
+                <div class="barra-habilidad__relleno" data-porcentaje="100"></div>
               </div>
             </div>
           </div>
@@ -287,7 +291,7 @@
         <!-- Elemento 1 -->
         <article class="timeline__elemento timeline__elemento--izquierda"
           aria-label="Formación: Técnico Superior en Desarrollo de Apps Multiplataforma">
-          <div class="timeline__tarjeta revelar revelar--desde-izquierda" tabindex="0">
+          <div class="timeline__tarjeta" tabindex="0">
             <p class="timeline__anio">2025 – Actualidad</p>
             <p class="timeline__centro">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -322,7 +326,7 @@
         <!-- Elemento 2 -->
         <article class="timeline__elemento timeline__elemento--derecha"
           aria-label="Formación: Técnico Superior en Sistemas Microinformáticos y Redes">
-          <div class="timeline__tarjeta revelar revelar--desde-derecha" tabindex="0">
+          <div class="timeline__tarjeta" tabindex="0">
             <p class="timeline__anio">2023 – 2025</p>
             <p class="timeline__centro">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -417,32 +421,45 @@
               </div>
             </article>
 
-            <!-- Proyecto: Checklist -->
-            <article class="tarjeta-proyecto" aria-label="Proyecto: Checklist - Aplicación de tareas para Android">
+            <!-- Proyecto: iCheck -->
+            <article class="tarjeta-proyecto" aria-label="Proyecto: iCheck - Aplicación de tareas para Android">
               <div class="tarjeta-proyecto__cuerpo">
                 <p class="tarjeta-proyecto__tipo">Aplicación Android</p>
-                <h3 class="tarjeta-proyecto__nombre">Checklist</h3>
+                <h3 class="tarjeta-proyecto__nombre">iCheck</h3>
                 <p class="tarjeta-proyecto__descripcion">
-                  Aplicación móvil para organizar tareas y pendientes, con una experiencia sencilla tipo lista de tareas.
+                  Aplicación móvil para organizar tareas y pendientes, conectada a una API REST.
                 </p>
                 <div class="tarjeta-proyecto__stack">
-                  <span class="etiqueta-tech">Android</span>
+                  <span class="etiqueta-tech">Kotlin</span>
+                  <span class="etiqueta-tech">Jetpack Compose</span>
+                  <span class="etiqueta-tech">Retrofit</span>
+                  <span class="etiqueta-tech">Bun</span>
+                  <span class="etiqueta-tech">Bun SQLite</span>
+                  <span class="etiqueta-tech">Elysia</span>
+                  <span class="etiqueta-tech">MVVM</span>
+                  <span class="etiqueta-tech">REST API</span>
                 </div>
               </div>
             </article>
 
-            <!-- Proyecto: Tienda de videojuegos -->
+            <!-- Proyecto: Ludoteca Tan -->
             <article class="tarjeta-proyecto"
-              aria-label="Proyecto: Tienda de videojuegos - Aplicación desarrollada con Java y Spring Boot">
+              aria-label="Proyecto: Ludoteca Tan - Tienda de videojuegos con Angular y microservicios">
               <div class="tarjeta-proyecto__cuerpo">
-                <p class="tarjeta-proyecto__tipo">Proyecto Java</p>
-                <h3 class="tarjeta-proyecto__nombre">Tienda de videojuegos</h3>
+                <p class="tarjeta-proyecto__tipo">Proyecto fullstack</p>
+                <h3 class="tarjeta-proyecto__nombre">Ludoteca Tan</h3>
                 <p class="tarjeta-proyecto__descripcion">
-                  Aplicación para una tienda de videojuegos, desarrollada con Java y Spring Boot.
+                  Tienda de videojuegos con frontend en Angular y backend Java dividido en microservicios.
                 </p>
                 <div class="tarjeta-proyecto__stack">
+                  <span class="etiqueta-tech">Angular</span>
+                  <span class="etiqueta-tech">TypeScript</span>
                   <span class="etiqueta-tech">Java</span>
                   <span class="etiqueta-tech">Spring Boot</span>
+                  <span class="etiqueta-tech">Spring Cloud</span>
+                  <span class="etiqueta-tech">Microservicios</span>
+                  <span class="etiqueta-tech">H2</span>
+                  <span class="etiqueta-tech">REST API</span>
                 </div>
               </div>
             </article>
